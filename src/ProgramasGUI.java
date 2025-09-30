@@ -6,7 +6,7 @@ import java.util.List;
 
 public class ProgramasGUI extends JFrame {
     public ProgramasGUI() {
-        setTitle("Programas Integrados em Interface Gráfica");
+        setTitle("Programas Java - GUI");
         setSize(700, 500);
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
@@ -263,7 +263,7 @@ public class ProgramasGUI extends JFrame {
         JPanel p = new JPanel(new BorderLayout(8,8));
         p.setBorder(BorderFactory.createEmptyBorder(10,10,10,10));
 
-        JLabel labelPrompt = new JLabel("Digite a temperatura do 1º freezer (Digite 0 para encerrar):");
+        JLabel labelPrompt = new JLabel("Digite a temperatura do 1º freezer (0 encerra):");
         JTextField entrada = new JTextField();
         JTextArea area = new JTextArea();
         area.setEditable(false);
@@ -340,5 +340,3 @@ public class ProgramasGUI extends JFrame {
         });
     }
 }
-
-
